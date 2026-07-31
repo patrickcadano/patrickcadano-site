@@ -11,7 +11,7 @@
       "So again I stare there waiting. Only this time doubt starts creeping. She's clearly not interested so what am I doing? Yet stubbornly, I keep going.",
       "Eventually I seemingly forgo my doubts, I swallow my pride. I pick up the phone and write. Hi! How are you? Again, quickly you respond, Still, I didn't expect you to respond so quickly. I yet again wonder, were you waiting for me? No, why would you be?"
     ],
-    "link": "notification.html"
+    "link": "poems/notification/"
   },
   "frogs": {
     "title": "Frogs",
@@ -22,7 +22,7 @@
       "Loud vehicles roaring by<br>Not a single star in the sky",
       "Yet the fondest<br>Most beautiful of nights"
     ],
-    "link": "frogs.html"
+    "link": "poems/frogs/"
   },
   "moon": {
     "title": "Sliver of Silver",
@@ -32,7 +32,7 @@
       "I maintain, it's a weird feeling. While ever cautious, I feel a slight hint of optimism. Far cry from my usual pessimistic self.",
       "But everything seems a bit more beautiful and she's the center of it all. A sliver of silver in the darkness. She's beautiful."
     ],
-    "link": "sliver-of-silver.html"
+    "link": "poems/sliver-of-silver/"
   },
   "ink": {
     "title": "Ink and Paper",
@@ -45,7 +45,7 @@
       "When you remain, even as we're apart.",
       "I itch for ink and paper as much as I still yearn for you."
     ],
-    "link": "ink-and-paper.html"
+    "link": "poems/ink-and-paper/"
   },
   "heart": {
     "title": "How Many Times",
@@ -65,7 +65,7 @@
       "I love you still, but I resign. Please let this love be quiet. Let it no longer desire. For I too now yearn for the quiet that isn't loud.",
       "One that doesn't drive me into the darkness."
     ],
-    "link": "how-many-times.html"
+    "link": "poems/how-many-times/"
   },
   "weary": {
     "title": "Weary",
@@ -87,7 +87,7 @@
       "We'll never be together,<br>You've made it loud and clear",
       "So weary heart please take the hint<br>Let her go, even if you still love her and find her dear."
     ],
-    "link": "weary.html"
+    "link": "poems/weary/"
   },
   "blessed": {
     "title": "Blessed",
@@ -97,6 +97,6 @@
       "The sun has done much for me.<br>A gentle reminder of beauty, a cause of a perspective-shift.<br>That the world isn't just riddled with regret and sadness,<br>But filled with little things, bundles of joy, if we only choose to notice.",
       "The sun has done much for me, and I am ever blessed. But it too must set.<br>Soon it will be night, darkness shall envelop once more.<br>But I will not be consumed, for I now carry the sun's light with me,<br>As my own, for I have been blessed."
     ],
-    "link": "blessed.html"
+    "link": "poems/blessed/"
   }
 }
